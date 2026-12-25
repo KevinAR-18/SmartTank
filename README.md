@@ -52,6 +52,8 @@ flowchart LR
 
 ## Hardware
 
+Hardware designed and built by **Ilham Purnomo**.
+
 | Complete system | Tank unit |
 |---|---|
 | <img src="docs/images/device/system-overview.jpg" width="380"> | <img src="docs/images/device/tank-unit.jpg" width="380"> |
