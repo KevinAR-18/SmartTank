@@ -1,5 +1,7 @@
 # Hardware
 
+Hardware designed and built by **Ilham Purnomo**.
+
 The system has two devices: the **tank unit**, mounted at the water tank, and the **Desk Transceiver**, a USB stick-style receiver plugged into the computer. It went through two generations.
 
 | | v1 prototype (Aug–Sep 2024) | v2 final (Nov–Dec 2024) |
