@@ -2,7 +2,7 @@
 
 A device that monitors water quality and water level in a storage tank over **SMS (GSM)**, paired with a desktop application. No internet is needed at the tank site, only cellular coverage.
 
-Built during an MBKM internship at Helber Elektronika Indonesia (August 2024 – January 2025).
+Built during an MBKM internship at Helber Elektronika Indonesia (September 2024 – January 2025).
 
 <p align="center">
   <img src="docs/images/device/hero-tank-unit-and-receiver.jpg" alt="Smart Tank tank unit and Desk Transceiver" width="640">
